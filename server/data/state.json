@@ -1,0 +1,89 @@
+{
+  "nodes": [],
+  "services": [],
+  "customers": [],
+  "licenses": [],
+  "customerLicenses": [],
+  "domainProposals": [],
+  "domainReleases": [],
+  "domains": [],
+  "settings": {
+    "logs": {
+      "retentionDays": 30,
+      "maxEntries": 200000,
+      "captureCustomerTraffic": true
+    }
+  },
+  "keys": {
+    "activeKeyId": "key-1",
+    "keys": [
+      {
+        "id": "key-1",
+        "status": "active",
+        "createdAt": "2025-01-01T00:00:00.000Z"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "ts": "2025-12-30T08:29:54.686Z",
+      "level": "info",
+      "msg": "admin login: admin",
+      "source": "platform-admin",
+      "category": "audit",
+      "action": null,
+      "actor": null,
+      "target": null,
+      "meta": null
+    },
+    {
+      "ts": "2025-12-30T08:01:09.055Z",
+      "level": "info",
+      "msg": "admin login: admin",
+      "source": "platform-admin",
+      "category": "audit",
+      "action": null,
+      "actor": null,
+      "target": null,
+      "meta": null
+    },
+    {
+      "ts": "2025-12-29T20:47:32.343Z",
+      "level": "info",
+      "msg": "admin login: admin",
+      "source": "platform-admin",
+      "category": "audit",
+      "action": null,
+      "actor": null,
+      "target": null,
+      "meta": null
+    },
+    {
+      "ts": "2025-12-29T11:05:46.175Z",
+      "level": "info",
+      "msg": "admin login: admin",
+      "source": "platform-admin",
+      "category": "audit",
+      "action": null,
+      "actor": null,
+      "target": null,
+      "meta": null
+    },
+    {
+      "ts": "2025-12-29T11:05:41.328Z",
+      "level": "info",
+      "msg": "admin login: admin",
+      "source": "platform-admin",
+      "category": "audit",
+      "action": null,
+      "actor": null,
+      "target": null,
+      "meta": null
+    }
+  ],
+  "billing": {
+    "currency": "USD",
+    "usage": [],
+    "invoices": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ogp-platform-admin",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "scripts": {
+    "dev": "concurrently -n server,web \"PORT=3001 npm -w server run dev\" \"API_PORT=3001 npm -w web run dev\"",
+    "build": "npm -w web run build && node scripts/sync-web-to-server.mjs && npm -w server run build",
+    "start": "npm -w server run start"
+  }
+}
